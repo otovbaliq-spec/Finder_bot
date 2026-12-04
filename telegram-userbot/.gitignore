@@ -1,0 +1,21 @@
+# Maxfiy ma'lumotlar - GITGA YUKLANMAYDI
+.env
+*.session
+*.session-journal
+
+# Ma'lumotlar bazasi (ichida sessiyalar bor!)
+*.db
+*.db-wal
+*.db-shm
+*.sqlite3
+
+# Loglar
+*.log
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/
+.idea/
+.vscode/
